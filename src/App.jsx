@@ -1,6 +1,13 @@
-import React from 'react';
+import React, { useState } from 'react';
+import LogActivity from './LogActivity';
 
 const App = () => {
+  const [view, setView] = useState('dashboard');
+
+  if (view === 'log-activity') {
+    return <LogActivity onBack={() => setView('dashboard')} />;
+  }
+
   return (
     <div className="bg-surface text-on-surface min-h-[max(884px,100dvh)]">
       <header className="bg-[#f8fafb] dark:bg-slate-950 flex justify-between items-center px-6 py-4 w-full max-w-screen-2xl mx-auto top-0 z-40 sticky">
@@ -39,7 +46,10 @@ const App = () => {
               <p className="text-2xl font-bold text-primary">342 / 450</p>
             </div>
             <div className="h-12 w-[2px] bg-outline-variant/30 hidden sm:block"></div>
-            <button className="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-3 rounded-md font-bold flex items-center gap-2 active:scale-95 transition-transform">
+            <button
+              onClick={() => setView('log-activity')}
+              className="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-3 rounded-md font-bold flex items-center gap-2 active:scale-95 transition-transform"
+            >
               <span className="material-symbols-outlined">add</span>
               Log Workout
             </button>
