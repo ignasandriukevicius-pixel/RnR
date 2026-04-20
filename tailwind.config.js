@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+              "primary-fixed": "#dde1ff",
+              "on-secondary-fixed": "#341100",
+              "on-secondary": "#ffffff",
+              "surface-container-highest": "#e1e3e4",
+              "on-tertiary-container": "#4ef88b",
+              "on-tertiary-fixed": "#00210b",
+              "surface-variant": "#e1e3e4",
+              "primary": "#0035c5",
+              "surface-dim": "#d8dadb",
+              "on-primary-container": "#d4d9ff",
+              "surface-container-low": "#f2f4f5",
+              "tertiary-fixed-dim": "#2fe378",
+              "secondary-fixed-dim": "#ffb692",
+              "secondary": "#9f4200",
+              "surface": "#f8fafb",
+              "inverse-surface": "#2e3132",
+              "on-surface-variant": "#434657",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#b9c3ff",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f8fafb",
+              "inverse-primary": "#b9c3ff",
+              "background": "#f8fafb",
+              "on-error-container": "#93000a",
+              "on-secondary-container": "#562000",
+              "on-tertiary": "#ffffff",
+              "inverse-on-surface": "#eff1f2",
+              "surface-container-high": "#e6e8e9",
+              "surface-container": "#eceeef",
+              "primary-container": "#0047ff",
+              "tertiary-container": "#006f35",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "secondary-fixed": "#ffdbcb",
+              "on-primary-fixed": "#001257",
+              "on-surface": "#191c1d",
+              "surface-tint": "#0046fa",
+              "outline-variant": "#c4c5da",
+              "on-secondary-fixed-variant": "#7a3000",
+              "tertiary-fixed": "#62ff95",
+              "on-background": "#191c1d",
+              "outline": "#747688",
+              "secondary-container": "#fd6c00",
+              "error": "#ba1a1a",
+              "tertiary": "#005426",
+              "on-primary-fixed-variant": "#0033c0",
+              "on-tertiary-fixed-variant": "#005226"
+      },
+      "borderRadius": {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+      },
+      "fontFamily": {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+      }
+    },
+  },
+  plugins: [],
+}
