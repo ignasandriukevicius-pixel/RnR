@@ -2,260 +2,186 @@ import React from 'react';
 
 const App = () => {
   return (
-    <div className="bg-surface text-on-surface min-h-[max(884px,100dvh)]">
-      <header className="bg-[#f8fafb] dark:bg-slate-950 flex justify-between items-center px-6 py-4 w-full max-w-screen-2xl mx-auto top-0 z-40 sticky">
-        <div className="flex items-center gap-4">
-          <div className="w-10 h-10 rounded-full overflow-hidden bg-slate-200">
-            <img
-              alt="Athlete Profile Photo"
-              className="w-full h-full object-cover"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuC17ha3nWn9I19E8LyRIyg6wNwtjfdlnBOfG0tEnDd_FsqNr_lmSDvo4hV4q9aMtdU1z4Icuy3zrVRjkFRsOHcwVatiu8TOSoMXpDjwoC1VSBLVg6nO0aks3YuMQtlUwGcHFoTI5H2VffbLBgjs9asNGO7w9TaS_vFFfEZlXEpi4ErvR2qbaxtTjpLKSjkgUBOMiQ31nAQ3JlviMLNNGtBk6B_sjIRm-Cee8oRiJjcSWi9Z2o0f0pe4KWesR7kcBj1ikUgf-dDsvsc"
-            />
+    <div className="bg-surface text-on-surface selection:bg-primary selection:text-on-primary font-body">
+      {/* TopAppBar */}
+      <header className="fixed top-0 w-full z-50 bg-[#110923]/80 backdrop-blur-lg shadow-[0_10px_30px_rgba(143,245,255,0.06)]">
+        <div className="flex justify-between items-center px-6 h-16 w-full max-w-screen-xl mx-auto">
+          <div className="flex items-center gap-4">
+            <div className="w-10 h-10 rounded-full overflow-hidden border border-outline-variant/30">
+              <img
+                alt="User profile"
+                className="w-full h-full object-cover"
+                data-alt="close-up portrait of a determined female athlete with soft cinematic lighting against a dark violet background"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo7Wa5ZbwEpep0irdjju7-UdgM-uFKtjGCNyrRJnr9ZrooZ-PXgU8MtRtOjs9WP9unPhWqOSr9B3ILD4CN1HEr-Gn03x2TjU1o69YJlsU6rSVjgn6BmZb_LVUj7NQBBF1s1kEcXH_uYJxjMAM5Em8adv0PTvh0191tnxotj5i6PU94jPuq5EfRzmjRuqvnhs7o0s7j5_MNzhwK0G-tQ9LxZJStQluCxnlBdDxxFuFX4Zt72Z_Au-g6XTQCMxQOKeHPlSYDpB5d9ZA"
+              />
+            </div>
+            <span className="text-2xl font-extrabold tracking-tighter text-[#8ff5ff] italic">RUNABL</span>
           </div>
-          <h1 className="text-2xl font-black tracking-tighter text-blue-700 dark:text-blue-500">Runabl</h1>
-        </div>
-        <div className="flex items-center gap-6">
-          <nav className="hidden md:flex gap-8">
-            <a className="text-blue-700 dark:text-blue-400 font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors px-2 py-1 rounded" href="#">Dashboard</a>
-            <a className="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors px-2 py-1 rounded" href="#">Training</a>
-            <a className="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors px-2 py-1 rounded" href="#">Athletes</a>
-            <a className="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors px-2 py-1 rounded" href="#">Profile</a>
+          <nav className="hidden md:flex items-center gap-8">
+            <a className="text-[#c3f400] font-bold tracking-tight uppercase transition-opacity hover:opacity-80" href="#">Feed</a>
+            <a className="text-slate-400 font-bold tracking-tight uppercase transition-opacity hover:opacity-80" href="#">Train</a>
+            <a className="text-slate-400 font-bold tracking-tight uppercase transition-opacity hover:opacity-80" href="#">Routes</a>
+            <a className="text-slate-400 font-bold tracking-tight uppercase transition-opacity hover:opacity-80" href="#">Profile</a>
           </nav>
-          <button className="text-blue-700 dark:text-blue-400 p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full">
-            <span className="material-symbols-outlined">notifications</span>
+          <button className="active:scale-95 duration-200 text-[#8ff5ff]">
+            <span className="material-symbols-outlined">bolt</span>
           </button>
         </div>
       </header>
 
-      <main className="max-w-screen-2xl mx-auto px-6 py-8 pb-32">
-        <section className="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
-          <div>
-            <p className="text-secondary font-bold tracking-widest text-xs uppercase mb-2">Weekly Insight</p>
-            <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">Precision Momentum</h2>
-          </div>
-          <div className="flex items-center gap-4">
-            <div className="text-right hidden sm:block">
-              <p className="text-sm text-outline font-medium">Training Stress Score</p>
-              <p className="text-2xl font-bold text-primary">342 / 450</p>
+      <main className="pt-16 pb-24 md:pb-0 min-h-screen kinetic-gradient overflow-hidden">
+        {/* Hero Section */}
+        <section className="relative px-6 pt-12 md:pt-24 max-w-screen-xl mx-auto flex flex-col md:flex-row items-center gap-12">
+          <div className="flex-1 z-10">
+            <div className="inline-flex items-center px-3 py-1 rounded-full bg-secondary/10 text-secondary mb-6 border border-secondary/20">
+              <span className="text-[10px] font-bold uppercase tracking-widest">New Season 2024</span>
             </div>
-            <div className="h-12 w-[2px] bg-outline-variant/30 hidden sm:block"></div>
-            <button className="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-3 rounded-md font-bold flex items-center gap-2 active:scale-95 transition-transform">
-              <span className="material-symbols-outlined">add</span>
-              Log Workout
-            </button>
+            <h1 className="text-5xl md:text-8xl font-extrabold tracking-[-0.04em] leading-none text-on-surface mb-8">
+              THE KINETIC <br /> <span className="text-primary italic">PULSE</span>
+            </h1>
+            <p className="text-on-surface-variant text-lg md:text-xl max-w-xl mb-10 font-medium">
+              Experience data that vibrates with potential. High-performance instruments for those who treat every second as a stadium event.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <button className="px-8 py-4 bg-gradient-to-b from-primary to-primary-dim text-on-primary font-extrabold uppercase tracking-tight rounded-md shadow-[0_0_20px_rgba(143,245,255,0.3)] active:scale-95 transition-transform">
+                Join as Athlete
+              </button>
+              <button className="px-8 py-4 border-2 border-primary/30 bg-transparent text-on-surface font-extrabold uppercase tracking-tight rounded-md hover:bg-primary/5 active:scale-95 transition-transform">
+                Coach Mode
+              </button>
+            </div>
+          </div>
+          {/* Asymmetric Hero Image */}
+          <div className="flex-1 relative">
+            <div className="relative w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl">
+              <img
+                alt="Running athlete"
+                className="w-full h-full object-cover"
+                data-alt="dynamic shot of a sprinter in motion at night with neon blue light trails reflecting off wet urban pavement"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIEjc51HAbyeY3f6brRnsAuQItejncGHmWdjAlNZBXQc6Czu6W9-K6VQXDfbamLJIaIfXJn5THTS0gYcw4Ib7zV5VwPLdCa2LmwUahYMRy-lkYGc2q-KeNKsq0YJV_sMZ4HKJ-8s7GSEyHlMOHvBFXxBLY9lF8DRn1cmjhemhyJafAL4oWyDcCDwFAmrMlkW2kQ95WhYf-0M_P6dKsJ-PpZcc4hs_mCWP4-kUtWCoW8Hdi5TfOMRbFy32-xOXo8moGsLV0i0RM6iU"
+              />
+              {/* Overlapping Glass Card */}
+              <div className="absolute bottom-6 -left-6 glass-panel p-6 rounded-2xl border border-outline-variant/20 shadow-2xl max-w-[240px]">
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="material-symbols-outlined text-secondary" style={{ fontVariationSettings: "'FILL' 1" }}>bolt</span>
+                  <span className="text-secondary font-bold text-sm uppercase tracking-tighter">Peak Performance</span>
+                </div>
+                <div className="text-3xl font-extrabold text-on-surface tracking-tighter">184 <span className="text-sm font-medium text-on-surface-variant uppercase">BPM</span></div>
+                <div className="w-full h-1 bg-surface-variant rounded-full mt-3 overflow-hidden">
+                  <div className="w-3/4 h-full bg-secondary shadow-[0_0_8px_#c3f400]"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2 flex flex-col gap-8">
-            <div className="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/10 shadow-sm">
-              <div className="flex justify-between items-center mb-8">
-                <h3 className="text-xl font-bold flex items-center gap-2">
-                  <span className="material-symbols-outlined text-primary">calendar_today</span>
-                  Weekly Plan
-                </h3>
-                <span className="text-sm font-semibold text-outline">Oct 23 - Oct 29</span>
-              </div>
-              <div className="grid grid-cols-1 md:grid-cols-7 gap-4">
-                {[
-                  { day: 'Mon', date: 23, completed: true },
-                  { day: 'Tue', date: 24, completed: true },
-                  { day: 'Wed', date: 25, active: true },
-                  { day: 'Thu', date: 26 },
-                  { day: 'Fri', date: 27 },
-                  { day: 'Sat', date: 28 },
-                  { day: 'Sun', date: 29 },
-                ].map((item, i) => (
-                  <div
-                    key={i}
-                    className={`${item.active ? 'bg-primary/5 border-2 border-primary shadow-lg scale-105' : 'bg-surface-container-low opacity-60'} ${item.active ? '' : item.completed ? 'opacity-60' : ''} p-4 rounded-lg flex flex-col items-center justify-center`}
-                  >
-                    <p className={`text-[10px] uppercase font-bold tracking-tighter ${item.active ? 'text-primary' : 'text-outline'} mb-1`}>{item.day}</p>
-                    <p className={`${item.active ? 'text-xl font-black text-primary' : 'text-lg font-bold'} mb-2`}>{item.date}</p>
-                    {item.completed && <span className="material-symbols-outlined text-tertiary" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>}
-                    {item.active && <div className="h-1.5 w-1.5 rounded-full bg-secondary"></div>}
+        {/* Bento Grid Features */}
+        <section className="px-6 py-24 max-w-screen-xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
+            {/* Large Feature Card */}
+            <div className="md:col-span-8 bg-surface-container-low rounded-3xl p-8 relative overflow-hidden group">
+              <div className="relative z-10">
+                <h2 className="text-3xl font-bold text-on-surface mb-4">Precision Timing</h2>
+                <p className="text-on-surface-variant max-w-md mb-8">Millisecond accuracy synchronized across every device. Built for professional athletic circuits.</p>
+                <div className="flex gap-4">
+                  <div className="p-4 bg-surface-container-highest rounded-2xl">
+                    <span className="text-secondary text-2xl font-black italic">0.01s</span>
+                    <p className="text-[10px] uppercase tracking-widest font-bold text-outline">Latency</p>
                   </div>
-                ))}
-              </div>
-              <div className="mt-8 space-y-4">
-                <div className="flex items-start gap-4 p-5 bg-primary/5 rounded-xl border-l-4 border-primary">
-                  <div className="mt-1 bg-primary text-on-primary p-2 rounded-lg">
-                    <span className="material-symbols-outlined">directions_run</span>
-                  </div>
-                  <div className="flex-grow">
-                    <div className="flex justify-between items-start">
-                      <h4 className="font-bold text-lg">Intervals: 4x400m</h4>
-                      <span className="text-xs font-bold px-2 py-1 bg-secondary-fixed text-on-secondary-fixed rounded uppercase">Target: Zone 5</span>
-                    </div>
-                    <p className="text-on-surface-variant text-sm mt-1">15m Warmup, 4x400m at 5k pace (90s rest), 10m Cooldown.</p>
+                  <div className="p-4 bg-surface-container-highest rounded-2xl">
+                    <span className="text-primary text-2xl font-black italic">50Hz</span>
+                    <p className="text-[10px] uppercase tracking-widest font-bold text-outline">Polling</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-4 p-5 bg-surface-container rounded-xl">
-                  <div className="mt-1 bg-outline text-on-surface-variant p-2 rounded-lg">
-                    <span className="material-symbols-outlined">event_note</span>
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-lg opacity-70">Tomorrow: 6km Easy Run</h4>
-                    <p className="text-outline text-sm mt-1">Keep HR below 145bpm. Focus on form and recovery.</p>
-                  </div>
-                </div>
+              </div>
+              <div className="absolute top-0 right-0 h-full w-1/2 opacity-40 group-hover:opacity-60 transition-opacity">
+                <img
+                  alt="Close up watch"
+                  className="w-full h-full object-cover"
+                  data-alt="close-up of a high-tech sleek digital fitness watch on an athlete wrist displaying neon cyan pulse data"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnXdnWEC7BXCy21vfvfx7IieeQRGPkzZZJIhY0uwC5C0LhgGtaei4soxl5xY0zNSrNc0oTlT2jlEeD_JsmOdPsrg4GCXQatvf-9901jTjlogElwMzjZpT80dEBqTjhvWnOx9lCplrB0jl279TMK6V8vnoOgep55nL_dHXHpzMOYvk5OrtJV5MMz7VvyOZ5-S12frjNSyxjTwkKMsKTa0NWVmCRKbXQjq4tCtL7SSG8Z5JpX2TyZq0UZ8hF0uwlwhWGd0emAhvyNzw"
+                />
               </div>
             </div>
+            {/* Small Vertical Card */}
+            <div className="md:col-span-4 bg-surface-container-high rounded-3xl p-8 border-l-4 border-secondary">
+              <span className="material-symbols-outlined text-secondary text-4xl mb-4" style={{ fontVariationSettings: "'FILL' 1" }}>map</span>
+              <h3 className="text-2xl font-bold text-on-surface mb-2">Live Heatmaps</h3>
+              <p className="text-on-surface-variant text-sm leading-relaxed">Visualize your territory with deep violet and electric cyan heat distributions across your city.</p>
+              <div className="mt-8 rounded-xl overflow-hidden h-32 bg-surface-container-lowest">
+                <img
+                  alt="Map of Tokyo"
+                  className="w-full h-full object-cover opacity-50 grayscale"
+                  data-alt="abstract stylized city map grid in dark violet and glowing cyan neon lines representing activity routes"
+                  data-location="Tokyo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJIikYiOOTpKX7CV5sOm60osbzZqqezgj5dOoE5lPUVhNO91dlvhxrs9eRi6Bk8KCBq1mqVW2UILQMLi_HKT6kDvbQMxmsndiHbTvN0jp83ZuojhoV4RHm-0ADpxRex6aossyShj1WxTssQ007YjIjBHw6NzDN2ArGPxhazqCsQkuNR1uGGLnBmNwY2afKGDF1QqmhgY-qzYKNZw0EzH3cizSQzST5kcnhwEfoNli3KryMkpvzwzTqC2I_Tkk9eEe-zjf6Hn1V8yo"
+                />
+              </div>
+            </div>
+            {/* Info Cards */}
+            <div className="md:col-span-4 bg-surface-container-low rounded-3xl p-8 hover:bg-surface-container transition-colors">
+              <span className="material-symbols-outlined text-primary text-4xl mb-4">groups</span>
+              <h3 className="text-xl font-bold text-on-surface mb-2">Social Pulse</h3>
+              <p className="text-on-surface-variant text-sm">Real-time ghost-running with your global community.</p>
+            </div>
+            <div className="md:col-span-4 bg-surface-container-low rounded-3xl p-8 hover:bg-surface-container transition-colors">
+              <span className="material-symbols-outlined text-tertiary text-4xl mb-4">fitness_center</span>
+              <h3 className="text-xl font-bold text-on-surface mb-2">Neural Training</h3>
+              <p className="text-on-surface-variant text-sm">AI-driven plans that adapt to your fatigue levels instantly.</p>
+            </div>
+            <div className="md:col-span-4 bg-surface-container-low rounded-3xl p-8 hover:bg-surface-container transition-colors">
+              <span className="material-symbols-outlined text-secondary text-4xl mb-4">bolt</span>
+              <h3 className="text-xl font-bold text-on-surface mb-2">Instant Recovery</h3>
+              <p className="text-on-surface-variant text-sm">Bio-feedback metrics to optimize your downtime.</p>
+            </div>
+          </div>
+        </section>
 
-            <div className="bg-surface-container-low rounded-xl p-8 border border-outline-variant/10">
-              <h3 className="text-xl font-bold mb-6 flex items-center gap-2">
-                <span className="material-symbols-outlined text-primary">history</span>
-                Recent Activity
-              </h3>
-              <div className="space-y-4">
-                <div className="bg-surface-container-lowest p-6 rounded-xl flex flex-wrap md:flex-nowrap items-center gap-6">
-                  <div className="w-full md:w-48 h-32 rounded-lg overflow-hidden bg-slate-200">
-                    <img alt="Run route map" className="w-full h-full object-cover grayscale brightness-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOJZRLJcikFZKUHS8roizch0Vr0pAIGhux0Dh5g9PEiFBVYultAz-GH_S7q4-fYqkz0bYGhMhwUjPCPbgNxmZJ2K_2H5K7_wQUalgH8esLcZU03Fq8AcNWI9iQLe1TgctAzJ6upcUBtdFLe8h2ysDzBn7UXa0TkrzR0SoGMwgfqDf8xE9Sn-WFm71EExpo6V-QnPybDpAORIbGQIESIdFjT8Si7g3cGoesXpoU7QlqlTydsn3XmHuyIXbJHz_UoCzDoCHVSgWYJLI" />
-                  </div>
-                  <div className="flex-grow">
-                    <div className="flex justify-between items-center mb-4">
-                      <div>
-                        <span className="text-[10px] font-black uppercase text-tertiary-container bg-tertiary/10 px-2 py-0.5 rounded">Completed</span>
-                        <h4 className="font-bold text-xl mt-1">Morning Tempo Session</h4>
-                      </div>
-                      <div className="text-right">
-                        <p className="text-xs font-medium text-outline">Yesterday</p>
-                        <p className="text-sm font-bold text-on-surface-variant">RPE: 7/10</p>
-                      </div>
-                    </div>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                      <div>
-                        <p className="text-[10px] uppercase font-bold text-outline">Distance</p>
-                        <p className="text-lg font-bold">10.2 <span className="text-xs font-normal text-outline">km</span></p>
-                      </div>
-                      <div>
-                        <p className="text-[10px] uppercase font-bold text-outline">Duration</p>
-                        <p className="text-lg font-bold">48:12</p>
-                      </div>
-                      <div>
-                        <p className="text-[10px] uppercase font-bold text-outline">Avg Pace</p>
-                        <p className="text-lg font-bold">4:43 <span className="text-xs font-normal text-outline">/km</span></p>
-                      </div>
-                      <div>
-                        <p className="text-[10px] uppercase font-bold text-outline">Calories</p>
-                        <p className="text-lg font-bold">784 <span className="text-xs font-normal text-outline">kcal</span></p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between border-l-4 border-error opacity-80">
-                  <div className="flex items-center gap-6">
-                    <div className="w-16 h-16 rounded-full bg-error-container flex items-center justify-center text-error">
-                      <span className="material-symbols-outlined text-3xl">close</span>
-                    </div>
-                    <div>
-                      <span className="text-[10px] font-black uppercase text-error-container bg-error/10 px-2 py-0.5 rounded">Missed</span>
-                      <h4 className="font-bold text-lg mt-1 text-on-surface-variant">Strength & Mobility Alpha</h4>
-                      <p className="text-sm text-outline">Monday, Oct 23</p>
-                    </div>
-                  </div>
-                  <button className="text-primary font-bold text-sm hover:underline">Reschedule</button>
-                </div>
+        {/* Stats Section (The Kinetic Glow) */}
+        <section className="relative py-24 bg-surface-container-lowest/50">
+          <div className="max-w-screen-xl mx-auto px-6 text-center">
+            <h2 className="text-secondary text-sm font-black uppercase tracking-[0.4em] mb-12">System Momentum</h2>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-12">
+              <div>
+                <div className="text-5xl md:text-7xl font-black text-on-surface tracking-tighter mb-2">12.4M</div>
+                <p className="text-outline text-xs uppercase font-bold tracking-widest">Kms Tracked</p>
+              </div>
+              <div>
+                <div className="text-5xl md:text-7xl font-black text-primary tracking-tighter mb-2">84K</div>
+                <p className="text-outline text-xs uppercase font-bold tracking-widest">Active Athletes</p>
+              </div>
+              <div>
+                <div className="text-5xl md:text-7xl font-black text-on-surface tracking-tighter mb-2">99.9</div>
+                <p className="text-outline text-xs uppercase font-bold tracking-widest">Uptime Accuracy</p>
+              </div>
+              <div>
+                <div className="text-5xl md:text-7xl font-black text-tertiary tracking-tighter mb-2">500+</div>
+                <p className="text-outline text-xs uppercase font-bold tracking-widest">Elite Coaches</p>
               </div>
             </div>
           </div>
-
-          <aside className="flex flex-col gap-8">
-            <div className="bg-inverse-surface text-inverse-on-surface rounded-xl p-8 relative overflow-hidden">
-              <div className="absolute -top-12 -right-12 w-48 h-48 bg-primary/20 rounded-full blur-3xl"></div>
-              <p className="text-xs font-bold uppercase tracking-widest text-primary-fixed mb-4">Coach Insights</p>
-              <h3 className="text-2xl font-bold mb-4">Performance Arc is Rising</h3>
-              <p className="text-sm leading-relaxed mb-8 opacity-80 italic">"Your aerobic base is stabilizing. The interval session today will test your lactate threshold—focus on consistent breathing cycles."</p>
-              <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full overflow-hidden">
-                  <img alt="Coach Peterson" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBhfh1LEEAHtodVgPLAirxfAnmjVQgBXA6uIA3Fci3tPkKoR5xgJXAD0dxA7-zto_6fTqpz5xOrqAtOcOB9kDB8jbS9EHF94WvoPe9c4iwcGHs2p8K4k7KxQPBKyNgMvN4WVekJ5mVS51_-SWlIuV7mll_MEv6SLE_qGTDrYA4i4buSjTTZfiZshlMrEHq79idw0r21nfQ8kK0gHotE0ejN6fEvtumnszxnJMph6dSx2tRyNoYLarswmOi01KHPPevBj6HMto2yoQ" />
-                </div>
-                <div>
-                  <p className="text-xs font-bold">Coach Peterson</p>
-                  <p className="text-[10px] opacity-60">Elite Performance Lab</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/10 shadow-sm">
-              <h3 className="text-lg font-bold mb-6">Volume Distribution</h3>
-              <div className="space-y-6">
-                <div>
-                  <div className="flex justify-between text-xs font-bold mb-2">
-                    <span>Running</span>
-                    <span>82%</span>
-                  </div>
-                  <div className="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
-                    <div className="h-full bg-primary" style={{ width: '82%' }}></div>
-                  </div>
-                </div>
-                <div>
-                  <div className="flex justify-between text-xs font-bold mb-2">
-                    <span>Strength</span>
-                    <span>12%</span>
-                  </div>
-                  <div className="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
-                    <div className="h-full bg-secondary" style={{ width: '12%' }}></div>
-                  </div>
-                </div>
-                <div>
-                  <div className="flex justify-between text-xs font-bold mb-2">
-                    <span>Recovery</span>
-                    <span>6%</span>
-                  </div>
-                  <div className="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
-                    <div className="h-full bg-tertiary" style={{ width: '6%' }}></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white/80 backdrop-blur-md p-6 rounded-xl border border-primary/10 flex flex-col items-center text-center">
-              <div className="w-20 h-20 rounded-full bg-gradient-to-br from-tertiary-fixed to-tertiary-container flex items-center justify-center text-white mb-4">
-                <span className="material-symbols-outlined text-4xl" style={{fontVariationSettings: "'FILL' 1"}}>workspace_premium</span>
-              </div>
-              <h3 className="font-bold text-lg">Weekly Goal</h3>
-              <p className="text-sm text-outline mt-1">Complete 45km total distance</p>
-              <div className="mt-4 w-full bg-surface-container-low h-1 rounded-full overflow-hidden">
-                <div className="bg-tertiary h-full" style={{ width: '44%' }}></div>
-              </div>
-              <p className="text-[10px] font-black text-tertiary mt-2 uppercase tracking-tighter">20.2km / 45km</p>
-            </div>
-          </aside>
-        </div>
+        </section>
       </main>
 
-      <nav className="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 shadow-xl z-50">
-        <a className="flex flex-col items-center justify-center text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-3 py-1" href="#">
-          <span className="material-symbols-outlined">dashboard</span>
-          <span className="text-[11px] font-semibold uppercase tracking-widest mt-1">Dashboard</span>
-        </a>
-        <a className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-600" href="#">
-          <span className="material-symbols-outlined">directions_run</span>
-          <span className="text-[11px] font-semibold uppercase tracking-widest mt-1">Training</span>
-        </a>
-        <a className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-600" href="#">
-          <span className="material-symbols-outlined">group</span>
-          <span className="text-[11px] font-semibold uppercase tracking-widest mt-1">Athletes</span>
-        </a>
-        <a className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-600" href="#">
+      {/* BottomNavBar (Mobile Only) */}
+      <nav className="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-6 bg-[#110923]/90 backdrop-blur-xl rounded-t-[32px] z-50 shadow-[0_-10px_40px_rgba(172,138,255,0.08)]">
+        <button className="flex flex-col items-center justify-center text-slate-500 hover:text-[#8ff5ff] transition-colors active:scale-90 duration-150">
+          <span className="material-symbols-outlined">explore</span>
+          <span className="font-medium text-[10px] tracking-wider uppercase mt-1">Feed</span>
+        </button>
+        <button className="flex flex-col items-center justify-center text-[#c3f400] bg-[#c3f400]/10 rounded-2xl px-4 py-1 active:scale-90 duration-150">
+          <span className="material-symbols-outlined">fitness_center</span>
+          <span className="font-medium text-[10px] tracking-wider uppercase mt-1">Train</span>
+        </button>
+        <button className="flex flex-col items-center justify-center text-slate-500 hover:text-[#8ff5ff] transition-colors active:scale-90 duration-150">
+          <span className="material-symbols-outlined">map</span>
+          <span className="font-medium text-[10px] tracking-wider uppercase mt-1">Routes</span>
+        </button>
+        <button className="flex flex-col items-center justify-center text-slate-500 hover:text-[#8ff5ff] transition-colors active:scale-90 duration-150">
           <span className="material-symbols-outlined">person</span>
-          <span className="text-[11px] font-semibold uppercase tracking-widest mt-1">Profile</span>
-        </a>
+          <span className="font-medium text-[10px] tracking-wider uppercase mt-1">Profile</span>
+        </button>
       </nav>
-
-      <footer className="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
-        <div className="mb-8 md:mb-0">
-          <p className="font-bold text-blue-700 text-xl tracking-tighter mb-2">Runabl Kinetic Precision.</p>
-          <p className="text-slate-500 text-sm">© 2024 Runabl Kinetic Precision. All rights reserved.</p>
-        </div>
-        <div className="flex gap-8 flex-wrap justify-center">
-          <a className="text-slate-500 font-medium text-sm hover:text-blue-600 hover:underline" href="#">The Science</a>
-          <a className="text-slate-500 font-medium text-sm hover:text-blue-600 hover:underline" href="#">Privacy Policy</a>
-          <a className="text-slate-500 font-medium text-sm hover:text-blue-600 hover:underline" href="#">Coaching Terms</a>
-          <a className="text-slate-500 font-medium text-sm hover:text-blue-600 hover:underline" href="#">API Documentation</a>
-        </div>
-      </footer>
     </div>
   );
 };

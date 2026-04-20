@@ -2,8 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+    body {
+        font-family: 'Manrope', sans-serif;
+        min-height: max(884px, 100dvh);
+    }
+}
+
 .material-symbols-outlined {
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
 }
-body { font-family: 'Inter', sans-serif; }
-h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+
+.glass-panel {
+    backdrop-filter: blur(16px);
+    background: rgba(43, 31, 69, 0.4);
+}
+
+.kinetic-gradient {
+    background: radial-gradient(circle at top right, #2b1f45 0%, #110923 100%);
+}
